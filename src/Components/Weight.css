@@ -1,0 +1,62 @@
+.weight-card {
+  position: relative;
+  overflow: hidden;
+
+  width: 320px;
+  height: 80px;
+  padding: 20px;
+
+  border: 1px solid #333;
+  border-radius: 10px;
+
+   background:
+    radial-gradient(
+      circle at top right,
+      rgba(190, 255, 0, 0.12),
+      transparent 60%
+    ),
+    #252525;
+
+  color: white;
+}
+
+.weight-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  border-radius: 8px;
+  background-color: #363636;
+
+  font-size: 20px;
+  color: #c8d7e5;
+}
+
+.weight-change {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+
+  margin: 0;
+  font-weight: 600;
+  color: #a7c8d9;
+}
+
+.weight-info {
+  position: absolute;
+  bottom: 20px;
+}
+
+.weight-info h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.weight-info p {
+  margin: 4px 0 0;
+  color: #c6c0a5;
+  font-weight: 600;
+}
